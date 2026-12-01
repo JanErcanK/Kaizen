@@ -124,4 +124,6 @@ See the [release checklist](docs/RELEASE.md) for current blockers. Presence of o
 
 ## Author and rights
 
-Created by [JanErcanK](https://github.com/JanErcanK). This repository is a portfolio project, not an open-source release. **Reuse of the author's work requires prior express written permission.** Third-party components retain their own licenses. See [LICENSE.md](LICENSE.md).
+© 2026 Jan Kilic. This repository presents Kaizen as a portfolio project. The [rights notice](LICENSE.md) lists the terms for the app code, artwork and third-party assets. The adapted anatomy models have their own [credits and CC BY-SA 4.0 terms](assets/models/KAIZEN_ANATOMY_LICENSE.txt).
+
+Für Quellcode, 3D-Modelle und Design gelten die in [LICENSE.md](LICENSE.md) genannten Bedingungen. Für Nutzungen, die über die eingeräumten Rechte hinausgehen, erreichst du mich unter [kaizenfitflow@proton.me](mailto:kaizenfitflow@proton.me).
